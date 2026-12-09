@@ -34,9 +34,9 @@ I build custom websites for Chicago small businesses and for musicians and bands
 #### Enhanced BridgestoneMarketing.com across Angular, .NET, SQL, and Kendo UI.
 
 ### ⭐ Personal Projects
-#### [ArborKin](https://github.com/shalant/ArborKin) — JS‑free generational layout engine + Azure SQL + CI/CD
+#### [ArborKin](https://github.com/shalant/FamilyTree) — JS‑free generational layout engine + Azure SQL + CI/CD
 
-#### [BizMachina](https://github.com/shalant/BizMachina) — AI-powered document ingestion for SMB paperwork processing
+#### BizMachina — AI-powered document ingestion for SMB paperwork processing
 
 #### [GigSync](https://github.com/shalant/GigSync) — musician gig-calendar automation: parses gig-confirmation emails via the Claude API and auto-updates a client's website through an embeddable widget (live backend on Cloudflare Workers, validated against a real client site)
 
@@ -133,8 +133,6 @@ I build custom websites for Chicago small businesses and for musicians and bands
 
 **[View 340+ projects on GitHub →](https://github.com/shalant)**
 
-![shalant’s github stats](https://github-readme-stats.vercel.app/api?username=shalant)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shalant)](https://github.com/shalant)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=shalant)
 
 ---
